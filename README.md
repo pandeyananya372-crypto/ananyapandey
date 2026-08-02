@@ -1,0 +1,2 @@
+# ananyapandey
+# Hi, I'm Ananya👋🎓 BCA Student Python | SQL | Excel | Tableau | Power BI  ## About Me  I enjoy solving business problems using data. I am currently building projects in data analytics, dashboards, and Python.  ## Skills-Python-SQL-Excel-Tableau-Power BI  ## Certifications-Tata GenAI Powered Data Analytics-Deloitte Data Analytics-Cloud Computing  
