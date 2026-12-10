@@ -1,0 +1,1 @@
+BCA student learning Python, SQL, Excel, Tableau, Power BI, Pandas, and data visualization. Built small data analysis projects and use Git for version control.
