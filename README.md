@@ -2,25 +2,25 @@
 
 🎓 Final-year BCA student | Aspiring Data Analyst
 
-I am building practical projects in Python, data analytics, SQL, and AI. I enjoy turning raw data into useful insights and creating beginner-friendly applications.
+I build practical projects with Python and data analytics tools, and I am developing my skills in SQL, visualization, and AI-assisted applications.
 
 ## Skills
 
 - **Programming:** Python, C++, Java
-- **Data & Analytics:** Pandas, SQL, Excel, Tableau, Power BI
-- **Web:** HTML, CSS
+- **Data analytics:** Pandas, SQL, Excel, Tableau, Power BI
+- **Web basics:** HTML, CSS
 - **Tools:** Git, GitHub, VS Code
 
-## Featured Projects
+## Portfolio Projects
 
-| Project | What it demonstrates |
-|---|---|
-| [Blockchain in Python](https://github.com/pandeyananya372-crypto/myblockchain1) | SHA-256 hashing, transaction validation, blocks, and chain validation |
-| Personal Finance Analytics | Planned project: transaction cleaning, expense summaries, and visualizations |
-| Sales Data Analysis | Planned project: SQL queries, sales KPIs, and business insights |
-| AI Resume Analyzer | Planned project: resume text extraction and job-description keyword matching |
+| Project | Focus | Repository |
+|---|---|---|
+| Personal Finance Analytics | Data cleaning, expense summaries, monthly and category charts | [Open project](projects/personal-finance-analytics/) |
+| Sales Data Analysis | Revenue KPIs, product and regional analysis, monthly trends | [Open project](projects/sales-data-analysis/) |
+| AI Resume Keyword Matcher | Local resume/job-description keyword comparison | [Open project](projects/ai-resume-keyword-matcher/) |
+| Python Blockchain Demonstration | SHA-256 hashing, transactions, linked blocks, chain validation | [Open repository](https://github.com/pandeyananya372-crypto/myblockchain1) |
 
-> Projects marked as planned are under development and are not yet published as completed work.
+The three analytics/utility projects include starter code and fictional sample data. They are portfolio learning projects, not production systems.
 
 ## Certifications
 
@@ -28,8 +28,12 @@ I am building practical projects in Python, data analytics, SQL, and AI. I enjoy
 - Deloitte Australia – Data Analytics
 - Introduction to Cloud Computing
 
+## Currently learning
+
+Python for data analysis • SQL • Data visualization • Git/GitHub
+
 ## Connect
 
-- **GitHub:** [pandeyananya372-crypto](https://github.com/pandeyananya372-crypto)
 - **LinkedIn:** [Ananya Pandey](https://www.linkedin.com/in/ananya-pandey-a34716344)
-- **Email:** pandeyananya372@gmail.com
+- **Email:** [pandeyananya372@gmail.com](mailto:pandeyananya372@gmail.com)
+- **GitHub:** [pandeyananya372-crypto](https://github.com/pandeyananya372-crypto)
