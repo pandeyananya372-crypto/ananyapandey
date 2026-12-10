@@ -1,0 +1,13 @@
+Transaction_ID,Date,Description,Category,Type,Amount_INR,Payment_Method,City
+T001,2026-01-03,Monthly salary,Income,Income,25000,Bank Transfer,Jaipur
+T002,2026-01-04,Grocery store,Groceries,Expense,1850,UPI,Jaipur
+T003,2026-01-08,Bus pass,Transport,Expense,600,UPI,Jaipur
+T004,2026-01-10,Internet bill,Utilities,Expense,799,Card,Jaipur
+T005,2026-02-03,Monthly salary,Income,Income,25000,Bank Transfer,Jaipur
+T006,2026-02-05,Food delivery,Food,Expense,450,UPI,Jaipur
+T007,2026-02-09,Pharmacy,Health,Expense,320,Card,Jaipur
+T008,2026-02-14,Movie ticket,Entertainment,Expense,500,UPI,Jaipur
+T009,2026-03-03,Monthly salary,Income,Income,25000,Bank Transfer,Jaipur
+T010,2026-03-06,Grocery store,Groceries,Expense,2100,UPI,Jaipur
+T011,2026-03-11,Electricity bill,Utilities,Expense,1150,Card,Jaipur
+T012,2026-03-16,Auto fare,Transport,Expense,350,Cash,Jaipur
