@@ -15,12 +15,13 @@ I build practical projects with Python and data analytics tools, and I am develo
 
 | Project | Focus | Repository |
 |---|---|---|
-| Personal Finance Analytics | Data cleaning, expense summaries, monthly and category charts | [Open project](projects/personal-finance-analytics/) |
+| Personal Finance Analytics | Transaction cleaning, expense summaries, monthly and category charts | [Open project](projects/personal-finance-analytics/) |
 | Sales Data Analysis | Revenue KPIs, product and regional analysis, monthly trends | [Open project](projects/sales-data-analysis/) |
-| AI Resume Keyword Matcher | Local resume/job-description keyword comparison | [Open project](projects/ai-resume-keyword-matcher/) |
+| Student Performance Analysis | Subject score summaries and attendance-pattern exploration | [Open project](projects/student-performance-analysis/) |
+| Resume Keyword Matcher | Local resume/job-description keyword comparison | [Open project](projects/ai-resume-keyword-matcher/) |
 | Python Blockchain Demonstration | SHA-256 hashing, transactions, linked blocks, chain validation | [Open repository](https://github.com/pandeyananya372-crypto/myblockchain1) |
 
-The three analytics/utility projects include starter code and fictional sample data. They are portfolio learning projects, not production systems.
+The analytics projects use fictional sample datasets and include starter code. They are learning projects, not production systems.
 
 ## Certifications
 
